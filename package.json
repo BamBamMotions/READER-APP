@@ -1,0 +1,10 @@
+{
+  "name": "stagepen",
+  "version": "0.1.0",
+  "description": "Teach from a laptop or tablet with a clean audience screen",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win" },
+  "dependencies": { "pdfjs-dist": "4.10.38", "ws": "8.18.0" },
+  "devDependencies": { "electron": "^38.0.0", "electron-builder": "^26.0.0" },
+  "build": { "appId": "com.skywhite.stagepen", "productName": "StagePen", "files": ["main.js", "app.html"] }
+}
